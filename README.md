@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>🌱 I’m currently learning mobile development<br><br>👯 I’m looking to collaborate on UI/UX<br><br>💬 Ask me about Frontend<br><br>📫 How to reach me kevindave1308@gmail.com<br><br>
+<br><br>🌱 I’m currently learning mobile development<br><br>👯 I’m looking to collaborate on UI/UX<br><br>📫 How to reach me kevindave1308@gmail.com<br><br>
 
 
 ## 🌐 Socials:
